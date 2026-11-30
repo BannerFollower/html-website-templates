@@ -13,15 +13,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/PE2PBdyy2C0njMUrI">
+<a href="https://share.google/0PSHtPRcJWYQp6ap7">
   <img src="https://img.shields.io/badge/🚀_LIVE_PREVIEW-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=D97706" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/PE2PBdyy2C0njMUrI">
+<a href="https://share.google/0PSHtPRcJWYQp6ap7">
   <img src="https://img.shields.io/badge/📥_GET_TEMPLATES-D97706?style=for-the-badge&logo=github&logoColor=white&labelColor=B45309" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/PE2PBdyy2C0njMUrI">
+<a href="https://share.google/0PSHtPRcJWYQp6ap7">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-B45309?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=78350F" height="50"/>
 </a>
 
@@ -227,7 +227,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/PE2PBdyy2C0njMUrI">
+<a href="https://share.google/0PSHtPRcJWYQp6ap7">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_TEMPLATES-F59E0B?style=for-the-badge&logo=github&logoColor=black&labelColor=D97706" height="55"/>
 </a>
 
